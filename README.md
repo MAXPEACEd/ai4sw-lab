@@ -1,21 +1,4 @@
 # ai4sw-lab
-## 📂 Repository Structure  
-ai4sw-lab/
-│── lab-00/ # Lab-00: Mining Java Methods
-│ ├── build_java_methods_dataset.py
-│ ├── repos.txt
-│ ├── dataset/
-│ │ └── java_methods.csv
-│
-│── lab-01/ # Lab-01: N-gram Language Model
-│ ├── ngram_code_model.py
-│ ├── lab01_outputs/
-│ │ ├── metrics.json
-│ │ └── predictions_n3.jsonl
-│
-│── README.md
-
-
 ---
 
 ## 🔹 Lab-00: Mining Java Methods  
