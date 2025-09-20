@@ -1,0 +1,19 @@
+{
+  "ns": [
+    3,
+    5
+  ],
+  "chosen_n": 3,
+  "metrics": {
+    "3": {
+      "perplexity": 239.43749909285378,
+      "train_size": 35625,
+      "eval_size": 8907
+    },
+    "5": {
+      "perplexity": 1700.8990898484378,
+      "train_size": 35625,
+      "eval_size": 8907
+    }
+  }
+}

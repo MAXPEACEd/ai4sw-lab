@@ -1,0 +1,6 @@
+https://github.com/google/guava.git
+https://github.com/square/okhttp.git
+https://github.com/FasterXML/jackson-databind.git
+https://github.com/apache/commons-lang.git
+https://github.com/apache/commons-io.git
+https://github.com/google/gson.git
